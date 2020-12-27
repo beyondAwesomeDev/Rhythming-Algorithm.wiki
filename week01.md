@@ -1,4 +1,4 @@
-# 소원
+# sowon-dev
 https://leetcode.com/problems/implement-strstr/
 
-# 정현
+# kimjeonghyun3292
