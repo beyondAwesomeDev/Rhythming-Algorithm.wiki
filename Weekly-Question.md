@@ -7,5 +7,5 @@
 - kimjeonghyun3292 : 
 
 # week03
-- sowon-dev : https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+- sowon-dev : https://leetcode.com/problems/valid-palindrome/
 - kimjeonghyun3292 : 
