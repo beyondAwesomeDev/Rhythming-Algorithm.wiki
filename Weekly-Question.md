@@ -12,3 +12,18 @@
 
 # week04
 - sowon-dev : https://leetcode.com/problems/single-number/
+```java
+//테스트 메서드
+public static void main(String[] args) {
+    int[] nums =// {2, 2, 1};
+                //{4,1,2,1,2};
+                //{1};
+                //{-1,-1,-2}; //=> -2
+                //{1,3,1,-1,3};
+        {-336,513,-560,-481,-174,101,-997,40,-527,-784,-283,-336,513,-560,-481,-174,101,-997,40,-527,-784,-283,354}; //=> 354
+    System.out.println(singleNumber(nums));
+
+  }
+```
+
+- kimjeonghyun3292 :
