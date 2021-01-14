@@ -9,3 +9,6 @@
 # week03
 - sowon-dev : https://leetcode.com/problems/valid-palindrome/
 - kimjeonghyun3292 : https://codeup.kr/problem.php?id=1025
+
+# week04
+- sowon-dev : https://leetcode.com/problems/single-number/
