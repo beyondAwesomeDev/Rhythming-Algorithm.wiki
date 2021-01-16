@@ -26,4 +26,4 @@ public static void main(String[] args) {
   }
 ```
 
-- kimjeonghyun3292 :
+- kimjeonghyun3292 : https://codeup.kr/problem.php?id=1046
