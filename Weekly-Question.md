@@ -29,3 +29,8 @@ public static void main(String[] args) {
 ```
 
 - kimjeonghyun3292 : https://codeup.kr/problem.php?id=1046
+
+
+# week05
+- sowon-dev : https://leetcode.com/problems/factorial-trailing-zeroes/
+    * [참고 : factorial table](https://onlinemschool.com/math/formula/factorial_table/)
