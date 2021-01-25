@@ -38,4 +38,5 @@ public static void main(String[] args) {
 
 # week06
 - sowon-dev : https://leetcode.com/problems/contains-duplicate/
-- kimjeonghyun3292 
+    * 참고 : [week04의 퀴즈](https://sowon-dev.github.io/2021/01/11/210111al-l0136/)
+- kimjeonghyun3292 :
