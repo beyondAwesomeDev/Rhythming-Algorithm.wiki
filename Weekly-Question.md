@@ -35,3 +35,7 @@ public static void main(String[] args) {
 - sowon-dev : https://leetcode.com/problems/factorial-trailing-zeroes/
     * [참고 : factorial table](https://onlinemschool.com/math/formula/factorial_table/)
 - kimjeonghyun3292 : https://codeup.kr/problem.php?id=1072
+
+# week06
+- sowon-dev : https://leetcode.com/problems/contains-duplicate/
+- kimjeonghyun3292 
