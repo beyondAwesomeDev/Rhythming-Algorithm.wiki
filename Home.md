@@ -4,3 +4,6 @@
 # 🗺️ Schedule 
 2020.12.27 ~ 2021.04.18 (17 times)
 Every Sunday 11a.m.(KST) at Zoom
+
+# 🗺️ Weekly Quiz
+- [Weekly Quiz](https://github.com/beyondAwesomeDev/Rhythming-Algorithm/wiki/Weekly-Quiz)
