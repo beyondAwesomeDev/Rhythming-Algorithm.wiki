@@ -37,6 +37,9 @@ public static void main(String[] args) {
 - kimjeonghyun3292 : https://codeup.kr/problem.php?id=1072
 
 # week06
-- sowon-dev : https://leetcode.com/problems/contains-duplicate/ 또는 https://leetcode.com/problems/valid-anagram/
+- sowon-dev : https://leetcode.com/problems/contains-duplicate/
     * 첫번째 퀴즈 참고 : [week04의 퀴즈](https://sowon-dev.github.io/2021/01/11/210111al-l0136/)
 - kimjeonghyun3292 : https://codeup.kr/problem.php?id=1080
+
+# week07
+- sowon-dev : https://leetcode.com/problems/valid-anagram/
