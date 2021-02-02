@@ -43,3 +43,6 @@ public static void main(String[] args) {
 
 # week07
 - sowon-dev : https://leetcode.com/problems/valid-anagram/
+
+# week08
+- sowon-dev : https://leetcode.com/problems/power-of-three/
