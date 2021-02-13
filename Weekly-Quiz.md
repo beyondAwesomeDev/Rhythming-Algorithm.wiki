@@ -47,6 +47,7 @@ public static void main(String[] args) {
 
 # week08
 - sowon-dev : https://leetcode.com/problems/power-of-three/
+- kimjeonghyun3292 : https://codeup.kr/problem.php?id=1090
 
 # week09
 - sowon-dev : https://www.hackerrank.com/challenges/apple-and-orange/problem
