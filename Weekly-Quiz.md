@@ -51,6 +51,7 @@ public static void main(String[] args) {
 
 # week09
 - sowon-dev : https://www.hackerrank.com/challenges/apple-and-orange/problem
-    * etc 부가설명조언구하기 : https://sowon-dev.github.io/2021/02/17/210217al-hackerrank-Picking-Numbers/
 - kimjeonghyun3292 : https://codeup.kr/problem.php?id=1095
 
+# week10
+- sowon-dev : 
