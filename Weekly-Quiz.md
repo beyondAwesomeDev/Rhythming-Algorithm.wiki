@@ -54,4 +54,4 @@ public static void main(String[] args) {
 - kimjeonghyun3292 : https://codeup.kr/problem.php?id=1095
 
 # week10
-- sowon-dev : 
+- sowon-dev : https://www.hackerrank.com/challenges/strong-password/problem
