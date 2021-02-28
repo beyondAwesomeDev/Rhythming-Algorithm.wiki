@@ -55,3 +55,4 @@ public static void main(String[] args) {
 
 # week10
 - sowon-dev : https://www.hackerrank.com/challenges/strong-password/problem
+- kimjeonghyun3292 : https://programmers.co.kr/learn/courses/30/lessons/12916
