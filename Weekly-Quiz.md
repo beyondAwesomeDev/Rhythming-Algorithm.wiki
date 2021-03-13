@@ -60,3 +60,6 @@ public static void main(String[] args) {
 # week11
 - sowon-dev : https://www.hackerrank.com/challenges/tutorial-intro/problem
 - kimjeonghyun3292 : https://programmers.co.kr/learn/courses/30/lessons/12935
+
+# week12
+- kimjeonghyun3292 : https://programmers.co.kr/learn/courses/30/lessons/12901
