@@ -63,4 +63,4 @@ public static void main(String[] args) {
 
 # week12
 - kimjeonghyun3292 : https://programmers.co.kr/learn/courses/30/lessons/12901
-- sowon-dev : 
+- sowon-dev : https://www.hackerrank.com/challenges/library-fine/problem
