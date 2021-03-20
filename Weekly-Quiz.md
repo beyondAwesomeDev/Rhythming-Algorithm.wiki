@@ -67,3 +67,4 @@ public static void main(String[] args) {
 
 # week13
 - kimjeonghyun3292 : https://www.acmicpc.net/problem/3052
+- sowon-dev: https://www.hackerrank.com/challenges/sherlock-and-squares/problem
