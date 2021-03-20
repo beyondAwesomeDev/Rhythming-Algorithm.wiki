@@ -65,5 +65,5 @@ public static void main(String[] args) {
 - kimjeonghyun3292 : https://programmers.co.kr/learn/courses/30/lessons/12901
 - sowon-dev : https://www.hackerrank.com/challenges/library-fine/problem
 
-# week12
+# week13
 - kimjeonghyun3292 : https://www.acmicpc.net/problem/3052
