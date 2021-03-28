@@ -71,3 +71,4 @@ public static void main(String[] args) {
 
 # week14
 - sowon-dev: https://www.hackerrank.com/challenges/strings-xor/problem 
+- kimjeonghyun3292 : https://www.acmicpc.net/problem/1110
