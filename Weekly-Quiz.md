@@ -72,3 +72,12 @@ public static void main(String[] args) {
 # week14
 - sowon-dev: https://www.hackerrank.com/challenges/strings-xor/problem 
 - kimjeonghyun3292 : https://www.acmicpc.net/problem/1110
+
+# week15
+- sowon-dev: https://www.acmicpc.net/problem/10818
+- kimjeonghyun3292:
+
+* 회의안
+- [ ] week17 후 알고리즘스터디 지속?
+- [ ] 새로운 팀원? (홍보 등)
+- [ ] springboot프로젝트 함께?
