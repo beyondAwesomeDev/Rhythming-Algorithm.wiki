@@ -75,7 +75,7 @@ public static void main(String[] args) {
 
 # week15
 - sowon-dev: https://www.acmicpc.net/problem/10818
-- kimjeonghyun3292:
+- kimjeonghyun3292: https://www.acmicpc.net/problem/1264
 
 * 회의안
 - [ ] week17 후 알고리즘스터디 지속?
