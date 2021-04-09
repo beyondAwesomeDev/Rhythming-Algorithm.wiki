@@ -12,22 +12,6 @@
 
 # week04
 - sowon-dev : https://leetcode.com/problems/single-number/
-```java
-//테스트 메서드
-public int singleNumber(int[] nums) {
-  //여기에 코드를 입력하세요
-}
-public static void main(String[] args) {
-    int[] nums =// {2, 2, 1};
-                //{4,1,2,1,2};
-                //{1};
-                //{-1,-1,-2}; //=> -2
-                //{1,3,1,-1,3};
-        {-336,513,-560,-481,-174,101,-997,40,-527,-784,-283,-336,513,-560,-481,-174,101,-997,40,-527,-784,-283,354}; //=> 354
-    System.out.println(singleNumber(nums));
-  }
-```
-
 - kimjeonghyun3292 : https://codeup.kr/problem.php?id=1046
 
 
@@ -77,7 +61,9 @@ public static void main(String[] args) {
 - sowon-dev: https://www.acmicpc.net/problem/10818
 - kimjeonghyun3292: https://www.acmicpc.net/problem/1264
 
-* 회의안
+# week16
+
+# 회의안
 - [ ] week17 후 알고리즘스터디 지속?
 - [ ] 새로운 팀원? (홍보 등)
-- [ ] springboot프로젝트 함께?
+- [x] springboot프로젝트 함께?
