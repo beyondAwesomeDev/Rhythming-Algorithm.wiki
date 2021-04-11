@@ -63,6 +63,7 @@
 
 # week16
 - sowon-dev: https://www.acmicpc.net/problem/15596
+- kimjeonghyun3292: https://www.acmicpc.net/problem/1919
 
 
 # 회의안
