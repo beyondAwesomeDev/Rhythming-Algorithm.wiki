@@ -1,3 +1,3 @@
-week1
-- sowon-dev
--
+# week01
+- sowon-dev : 
+- kimjeonghyun3292
