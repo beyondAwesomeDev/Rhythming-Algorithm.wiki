@@ -65,8 +65,6 @@
 - sowon-dev: https://www.acmicpc.net/problem/15596
 - kimjeonghyun3292: https://www.acmicpc.net/problem/1919
 
-
-# 회의안
-- [ ] week17 후 알고리즘스터디 지속?
-- [ ] 새로운 팀원? (홍보 등)
-- [x] springboot프로젝트 함께?
+# week17
+- sowon-dev: https://www.acmicpc.net/problem/11654
+- kimjeonghyun3292:
