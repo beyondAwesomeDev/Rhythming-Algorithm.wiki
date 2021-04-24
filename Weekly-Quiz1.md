@@ -67,4 +67,4 @@
 
 # week17
 - sowon-dev: https://www.acmicpc.net/problem/11654
-- kimjeonghyun3292:
+- kimjeonghyun3292: https://www.acmicpc.net/problem/2455
